@@ -695,7 +695,7 @@ Releases key.
 
 ## Related Documentation
 
-- [Testing Reference](./testing-reference.md)
-- [How to Write a Test](../../how-to-guides/developers/write-a-test.md)
+- [Testing Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/testing-reference)
+- [How to Write a Test](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/write-a-test)
 - [Playwright Official API Docs](https://playwright.dev/docs/api/class-playwright)
 

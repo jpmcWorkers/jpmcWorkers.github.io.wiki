@@ -54,6 +54,6 @@ Mobile-first approach:
 
 ## Related Documentation
 
-- [Styling with Tailwind Tutorial](../../tutorials/developers/05-styling-with-tailwind.md)
-- [Styling System Reference](../../reference/developers/styling-system.md)
+- [Styling with Tailwind Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/05-styling-with-tailwind)
+- [Styling System Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/styling-system)
 

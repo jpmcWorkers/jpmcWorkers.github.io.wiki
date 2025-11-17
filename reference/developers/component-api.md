@@ -107,6 +107,6 @@ interface Props {
 
 ## Related Documentation
 
-- [How to Create a Component](../../how-to-guides/developers/create-a-component.md)
-- [Component Patterns Explanation](../../explanations/developers/component-patterns.md)
+- [How to Create a Component](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/create-a-component)
+- [Component Patterns Explanation](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/component-patterns)
 

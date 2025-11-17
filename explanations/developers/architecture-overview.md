@@ -43,7 +43,7 @@ This is a **static site** built with **Astro**, deployed to **GitHub Pages**.
 
 ## Project Structure
 
-See [Project Structure Reference](../../reference/developers/project-structure.md)
+See [Project Structure Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/project-structure)
 
 ## Data Flow
 
@@ -62,7 +62,7 @@ See [Project Structure Reference](../../reference/developers/project-structure.m
 
 ## Related Documentation
 
-- [Why Astro?](./why-astro.md)
-- [Content Collections Explained](./content-collections-explained.md)
-- [Component Patterns](./component-patterns.md)
+- [Why Astro?](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/why-astro)
+- [Content Collections Explained](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/content-collections-explained)
+- [Component Patterns](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/component-patterns)
 

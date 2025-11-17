@@ -113,7 +113,7 @@ TypeScript configuration:
 
 ## Related Documentation
 
-- [Component API Reference](./component-api.md)
-- [Content Schemas Reference](./content-schemas.md)
-- [Build Commands Reference](./build-commands.md)
+- [Component API Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/component-api)
+- [Content Schemas Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/content-schemas)
+- [Build Commands Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/build-commands)
 

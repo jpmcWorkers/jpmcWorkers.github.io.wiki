@@ -127,6 +127,6 @@ const item = await getEntry('collectionName', 'item-id');
 
 ## Related Documentation
 
-- [Content Collections Tutorial](../../tutorials/developers/04-content-collections.md)
-- [Content Collections Explained](../../explanations/developers/content-collections-explained.md)
+- [Content Collections Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/04-content-collections)
+- [Content Collections Explained](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/content-collections-explained)
 

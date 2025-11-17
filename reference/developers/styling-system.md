@@ -69,6 +69,6 @@ Defined in `src/styles/global.css`:
 
 ## Related Documentation
 
-- [Styling with Tailwind Tutorial](../../tutorials/developers/05-styling-with-tailwind.md)
-- [Styling Approach Explanation](../../explanations/developers/styling-approach.md)
+- [Styling with Tailwind Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/05-styling-with-tailwind)
+- [Styling Approach Explanation](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/styling-approach)
 

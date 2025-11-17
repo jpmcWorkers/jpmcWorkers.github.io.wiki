@@ -192,7 +192,7 @@ With Playwright, we could add:
 
 ## Related Documentation
 
-- [Testing Strategy](./testing-strategy.md)
-- [Testing Basics Tutorial](../../tutorials/developers/06-testing-basics.md)
+- [Testing Strategy](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/testing-strategy)
+- [Testing Basics Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/06-testing-basics)
 - [Playwright Official Docs](https://playwright.dev)
 

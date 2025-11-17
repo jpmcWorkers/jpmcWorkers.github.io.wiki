@@ -2,7 +2,7 @@
 
 **Type:** Tutorial  
 **Audience:** Developers  
-**Prerequisites:** Completed [Getting Started](01-getting-started.md), basic HTML/CSS knowledge
+**Prerequisites:** Completed [Getting Started](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/01-getting-started), basic HTML/CSS knowledge
 
 ## What You'll Learn
 
@@ -286,12 +286,12 @@ const href = "/about";
 
 Now that you understand Astro basics:
 
-- **[Your First Component](03-your-first-component.md)** - Build a reusable component
-- **[Content Collections](04-content-collections.md)** - Work with structured content
+- **[Your First Component](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/03-your-first-component)** - Build a reusable component
+- **[Content Collections](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/04-content-collections)** - Work with structured content
 
 ## Related Documentation
 
-- [Why Astro?](../../explanations/developers/why-astro.md)
-- [Component Patterns](../../explanations/developers/component-patterns.md)
-- [Project Structure Reference](../../reference/developers/project-structure.md)
+- [Why Astro?](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/why-astro)
+- [Component Patterns](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/component-patterns)
+- [Project Structure Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/project-structure)
 

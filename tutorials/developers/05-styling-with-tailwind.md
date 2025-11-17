@@ -2,7 +2,7 @@
 
 **Type:** Tutorial  
 **Audience:** Developers  
-**Prerequisites:** Completed [Your First Component](03-your-first-component.md), basic CSS knowledge
+**Prerequisites:** Completed [Your First Component](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/03-your-first-component), basic CSS knowledge
 
 ## What You'll Learn
 
@@ -339,12 +339,12 @@ Style a newsletter card component with:
 
 ## Next Steps
 
-- **[Testing Basics](06-testing-basics.md)** - Test your styled components
-- **[Component Patterns](../../explanations/developers/component-patterns.md)** - Learn more styling patterns
+- **[Testing Basics](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/06-testing-basics)** - Test your styled components
+- **[Component Patterns](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/component-patterns)** - Learn more styling patterns
 
 ## Related Documentation
 
-- [Styling System Reference](../../reference/developers/styling-system.md)
-- [Styling Approach Explanation](../../explanations/developers/styling-approach.md)
-- [Component API Reference](../../reference/developers/component-api.md)
+- [Styling System Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/styling-system)
+- [Styling Approach Explanation](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/styling-approach)
+- [Component API Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/component-api)
 

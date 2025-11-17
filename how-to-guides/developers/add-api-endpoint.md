@@ -114,7 +114,7 @@ For this project (GitHub Pages):
 
 ## Related Documentation
 
-- [Architecture Overview](../../explanations/developers/architecture-overview.md)
-- [Deployment Workflow](../../explanations/developers/deployment-workflow.md)
-- [Project Structure Reference](../../reference/developers/project-structure.md)
+- [Architecture Overview](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/architecture-overview)
+- [Deployment Workflow](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/deployment-workflow)
+- [Project Structure Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/project-structure)
 

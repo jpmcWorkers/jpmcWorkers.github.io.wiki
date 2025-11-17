@@ -60,6 +60,6 @@ const { size = "md", color = "blue" } = Astro.props;
 
 ## Related Documentation
 
-- [Your First Component Tutorial](../../tutorials/developers/03-your-first-component.md)
-- [Component API Reference](../../reference/developers/component-api.md)
+- [Your First Component Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/03-your-first-component)
+- [Component API Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/component-api)
 

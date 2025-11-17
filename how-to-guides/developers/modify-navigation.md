@@ -253,6 +253,6 @@ Update footer separately if needed.
 
 ## Related Documentation
 
-- [Navigation Config Reference](../../reference/developers/navigation-config.md)
-- [Project Structure Reference](../../reference/developers/project-structure.md)
+- [Navigation Config Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/navigation-config)
+- [Project Structure Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/project-structure)
 

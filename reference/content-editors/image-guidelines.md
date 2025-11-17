@@ -39,5 +39,5 @@ Always include descriptive alt text:
 
 ## Related Documentation
 
-- [How to Add Images](../../how-to-guides/content-editors/add-images-to-library.md)
+- [How to Add Images](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/add-images-to-library)
 

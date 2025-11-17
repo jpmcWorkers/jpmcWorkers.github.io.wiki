@@ -168,7 +168,7 @@ featured: true
 
 ## Related Documentation
 
-- [Adding a Newsletter Tutorial](../../tutorials/content-editors/02-adding-a-newsletter.md)
-- [Frontmatter Schemas Reference](../../reference/content-editors/frontmatter-schemas.md)
-- [Markdown Syntax Reference](../../reference/content-editors/markdown-syntax.md)
+- [Adding a Newsletter Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/02-adding-a-newsletter)
+- [Frontmatter Schemas Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/frontmatter-schemas)
+- [Markdown Syntax Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/markdown-syntax)
 

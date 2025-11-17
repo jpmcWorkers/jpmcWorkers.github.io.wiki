@@ -24,6 +24,6 @@
 
 ## Related Documentation
 
-- [How to Deploy Changes](../../how-to-guides/developers/deploy-changes.md)
-- [Deployment Workflow Explanation](../../explanations/developers/deployment-workflow.md)
+- [How to Deploy Changes](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/deploy-changes)
+- [Deployment Workflow Explanation](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/deployment-workflow)
 

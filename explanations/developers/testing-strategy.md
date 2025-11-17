@@ -215,8 +215,8 @@ Potential additions:
 
 ## Related Documentation
 
-- [Why Playwright?](./why-playwright.md)
-- [Testing Basics Tutorial](../../tutorials/developers/06-testing-basics.md)
-- [How to Run Tests](../../how-to-guides/developers/run-tests.md)
-- [Testing Reference](../../reference/developers/testing-reference.md)
+- [Why Playwright?](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/why-playwright)
+- [Testing Basics Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/06-testing-basics)
+- [How to Run Tests](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/run-tests)
+- [Testing Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/testing-reference)
 

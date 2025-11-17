@@ -266,13 +266,13 @@ Tests run automatically:
 
 ## Related Documentation
 
-- [Testing Basics Tutorial](../../tutorials/developers/06-testing-basics.md)
-- [How to Write a Test](./write-a-test.md)
-- [How to Debug Test Failures](./debug-test-failures.md)
-- [How to Test Accessibility](./test-accessibility.md)
-- [Testing Reference](../../reference/developers/testing-reference.md)
-- [Playwright API Reference](../../reference/developers/playwright-api-reference.md)
-- [Testing Strategy Explanation](../../explanations/developers/testing-strategy.md)
-- [Why Playwright?](../../explanations/developers/why-playwright.md)
-- [How to Fix Broken Links](./fix-broken-links.md)
+- [Testing Basics Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/06-testing-basics)
+- [How to Write a Test](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/write-a-test)
+- [How to Debug Test Failures](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/debug-test-failures)
+- [How to Test Accessibility](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/test-accessibility)
+- [Testing Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/testing-reference)
+- [Playwright API Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/playwright-api-reference)
+- [Testing Strategy Explanation](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/testing-strategy)
+- [Why Playwright?](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/why-playwright)
+- [How to Fix Broken Links](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/fix-broken-links)
 

@@ -86,5 +86,5 @@ Checks if a link is currently active.
 
 ## Related Documentation
 
-- [How to Modify Navigation](../../how-to-guides/developers/modify-navigation.md)
+- [How to Modify Navigation](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/modify-navigation)
 

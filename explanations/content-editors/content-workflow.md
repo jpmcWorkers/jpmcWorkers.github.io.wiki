@@ -55,6 +55,6 @@ PDFs in `public/booklets/`
 
 ## Related Documentation
 
-- [Content Organization](./content-organization.md)
-- [Adding a Newsletter Tutorial](../../tutorials/content-editors/02-adding-a-newsletter.md)
+- [Content Organization](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/content-organization)
+- [Adding a Newsletter Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/02-adding-a-newsletter)
 

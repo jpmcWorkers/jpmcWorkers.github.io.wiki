@@ -49,6 +49,6 @@ Builds for production (same as `npm run build`).
 
 ## Related Documentation
 
-- [How to Run Tests](../../how-to-guides/developers/run-tests.md)
-- [How to Deploy Changes](../../how-to-guides/developers/deploy-changes.md)
+- [How to Run Tests](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/run-tests)
+- [How to Deploy Changes](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/deploy-changes)
 

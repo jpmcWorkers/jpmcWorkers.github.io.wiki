@@ -2,7 +2,7 @@
 
 **Type:** Tutorial  
 **Audience:** Content Editors  
-**Prerequisites:** Completed [Content Editor Setup](01-content-editor-setup.md), basic Markdown knowledge
+**Prerequisites:** Completed [Content Editor Setup](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/01-content-editor-setup), basic Markdown knowledge
 
 ## What You'll Learn
 
@@ -336,12 +336,12 @@ Always end with a way for readers to get involved:
 
 ## Next Steps
 
-- **[Adding Resources](03-adding-resources.md)** - Create resource pages
-- **[Formatting Content](04-formatting-content.md)** - Master Markdown
+- **[Adding Resources](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/03-adding-resources)** - Create resource pages
+- **[Formatting Content](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/04-formatting-content)** - Master Markdown
 
 ## Related Documentation
 
-- [Frontmatter Schemas Reference](../../reference/content-editors/frontmatter-schemas.md)
-- [Markdown Syntax Reference](../../reference/content-editors/markdown-syntax.md)
-- [How to Add Newsletter](../../how-to-guides/content-editors/add-newsletter.md)
+- [Frontmatter Schemas Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/frontmatter-schemas)
+- [Markdown Syntax Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/markdown-syntax)
+- [How to Add Newsletter](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/add-newsletter)
 

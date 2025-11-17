@@ -150,8 +150,8 @@ npm run test     # Run tests
 
 Congratulations! You've set up your development environment. Next, learn about:
 
-- **[Understanding Astro](02-understanding-astro.md)** - Learn the basics of the Astro framework
-- **[Your First Component](03-your-first-component.md)** - Build a reusable component
+- **[Understanding Astro](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/02-understanding-astro)** - Learn the basics of the Astro framework
+- **[Your First Component](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/03-your-first-component)** - Build a reusable component
 
 ## Troubleshooting
 
@@ -174,7 +174,7 @@ If you see an error about the port being in use:
 
 ## Related Documentation
 
-- [Project Structure Reference](../../reference/developers/project-structure.md)
-- [Build Commands Reference](../../reference/developers/build-commands.md)
-- [Architecture Overview](../../explanations/developers/architecture-overview.md)
+- [Project Structure Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/project-structure)
+- [Build Commands Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/build-commands)
+- [Architecture Overview](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/architecture-overview)
 

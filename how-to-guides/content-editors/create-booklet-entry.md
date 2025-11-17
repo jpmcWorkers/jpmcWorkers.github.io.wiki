@@ -148,6 +148,6 @@ Link to booklets:
 
 ## Related Documentation
 
-- [Content Types Reference](../../reference/content-editors/content-types.md)
-- [Image Guidelines Reference](../../reference/content-editors/image-guidelines.md)
+- [Content Types Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/content-types)
+- [Image Guidelines Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/image-guidelines)
 

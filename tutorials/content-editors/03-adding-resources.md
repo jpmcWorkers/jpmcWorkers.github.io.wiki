@@ -2,7 +2,7 @@
 
 **Type:** Tutorial  
 **Audience:** Content Editors  
-**Prerequisites:** Completed [Adding a Newsletter](02-adding-a-newsletter.md)
+**Prerequisites:** Completed [Adding a Newsletter](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/02-adding-a-newsletter)
 
 ## What You'll Learn
 
@@ -372,12 +372,12 @@ Each resource should cover one topic thoroughly.
 
 ## Next Steps
 
-- **[Formatting Content](04-formatting-content.md)** - Master Markdown formatting
-- **[How to Update Resource Page](../../how-to-guides/content-editors/update-resource-page.md)** - Edit existing resources
+- **[Formatting Content](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/04-formatting-content)** - Master Markdown formatting
+- **[How to Update Resource Page](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/update-resource-page)** - Edit existing resources
 
 ## Related Documentation
 
-- [Frontmatter Schemas Reference](../../reference/content-editors/frontmatter-schemas.md)
-- [Content Types Reference](../../reference/content-editors/content-types.md)
-- [How to Add Newsletter](../../how-to-guides/content-editors/add-newsletter.md)
+- [Frontmatter Schemas Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/frontmatter-schemas)
+- [Content Types Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/content-types)
+- [How to Add Newsletter](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/add-newsletter)
 

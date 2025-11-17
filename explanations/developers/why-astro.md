@@ -46,6 +46,6 @@ Astro is perfect for this content-heavy website because:
 
 ## Related Documentation
 
-- [Architecture Overview](./architecture-overview.md)
-- [Content Collections Explained](./content-collections-explained.md)
+- [Architecture Overview](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/architecture-overview)
+- [Content Collections Explained](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/content-collections-explained)
 

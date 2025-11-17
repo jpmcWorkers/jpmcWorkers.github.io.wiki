@@ -53,6 +53,6 @@
 
 ## Related Documentation
 
-- [Formatting Content Tutorial](../../tutorials/content-editors/04-formatting-content.md)
-- [Image Guidelines Reference](../../reference/content-editors/image-guidelines.md)
+- [Formatting Content Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/04-formatting-content)
+- [Image Guidelines Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/image-guidelines)
 

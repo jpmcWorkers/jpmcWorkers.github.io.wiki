@@ -37,6 +37,6 @@ Printable booklets and PDFs.
 
 ## Related Documentation
 
-- [Adding a Newsletter Tutorial](../../tutorials/content-editors/02-adding-a-newsletter.md)
-- [Adding Resources Tutorial](../../tutorials/content-editors/03-adding-resources.md)
+- [Adding a Newsletter Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/02-adding-a-newsletter)
+- [Adding Resources Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/03-adding-resources)
 

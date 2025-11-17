@@ -37,6 +37,6 @@ All pages pre-rendered at build time:
 
 ## Related Documentation
 
-- [How to Deploy Changes](../../how-to-guides/developers/deploy-changes.md)
-- [Deployment Config Reference](../../reference/developers/deployment-config.md)
+- [How to Deploy Changes](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/deploy-changes)
+- [Deployment Config Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/deployment-config)
 

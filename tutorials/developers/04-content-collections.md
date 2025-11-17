@@ -2,7 +2,7 @@
 
 **Type:** Tutorial  
 **Audience:** Developers  
-**Prerequisites:** Completed [Your First Component](03-your-first-component.md), basic understanding of TypeScript
+**Prerequisites:** Completed [Your First Component](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/03-your-first-component), basic understanding of TypeScript
 
 ## What You'll Learn
 
@@ -296,12 +296,12 @@ const unionResources = resources.filter(resource =>
 
 ## Next Steps
 
-- **[Styling with Tailwind](05-styling-with-tailwind.md)** - Style your content displays
-- **[Testing Basics](06-testing-basics.md)** - Test your pages
+- **[Styling with Tailwind](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/05-styling-with-tailwind)** - Style your content displays
+- **[Testing Basics](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/06-testing-basics)** - Test your pages
 
 ## Related Documentation
 
-- [Content Collections Explained](../../explanations/developers/content-collections-explained.md)
-- [Content Schemas Reference](../../reference/developers/content-schemas.md)
-- [How to Add a Content Collection](../../how-to-guides/developers/add-content-collection.md)
+- [Content Collections Explained](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/content-collections-explained)
+- [Content Schemas Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/content-schemas)
+- [How to Add a Content Collection](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/add-content-collection)
 

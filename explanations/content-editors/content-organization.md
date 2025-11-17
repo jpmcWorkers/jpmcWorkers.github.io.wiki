@@ -43,6 +43,6 @@ Descriptive: `descriptive-name.png`
 
 ## Related Documentation
 
-- [File Naming Conventions Reference](../../reference/content-editors/file-naming-conventions.md)
-- [Content Types Reference](../../reference/content-editors/content-types.md)
+- [File Naming Conventions Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/file-naming-conventions)
+- [Content Types Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/content-types)
 

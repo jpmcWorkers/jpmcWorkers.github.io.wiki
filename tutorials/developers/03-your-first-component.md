@@ -2,7 +2,7 @@
 
 **Type:** Tutorial  
 **Audience:** Developers  
-**Prerequisites:** Completed [Understanding Astro](02-understanding-astro.md)
+**Prerequisites:** Completed [Understanding Astro](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/02-understanding-astro)
 
 ## What You'll Learn
 
@@ -375,12 +375,12 @@ Then use it in a test page with 3 different feature cards.
 
 ## Next Steps
 
-- **[Content Collections](04-content-collections.md)** - Work with structured content
-- **[Styling with Tailwind](05-styling-with-tailwind.md)** - Master Tailwind CSS
+- **[Content Collections](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/04-content-collections)** - Work with structured content
+- **[Styling with Tailwind](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/05-styling-with-tailwind)** - Master Tailwind CSS
 
 ## Related Documentation
 
-- [Component API Reference](../../reference/developers/component-api.md)
-- [Component Patterns](../../explanations/developers/component-patterns.md)
-- [How to Create a Component](../../how-to-guides/developers/create-a-component.md)
+- [Component API Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/component-api)
+- [Component Patterns](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/component-patterns)
+- [How to Create a Component](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/create-a-component)
 

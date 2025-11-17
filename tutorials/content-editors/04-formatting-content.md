@@ -2,7 +2,7 @@
 
 **Type:** Tutorial  
 **Audience:** Content Editors  
-**Prerequisites:** Completed [Adding Resources](03-adding-resources.md)
+**Prerequisites:** Completed [Adding Resources](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/03-adding-resources)
 
 ## What You'll Learn
 
@@ -461,13 +461,13 @@ Use headings, lists, and line breaks to make content scannable.
 
 You've mastered Markdown formatting! Now explore:
 
-- [How to Add Newsletter](../../how-to-guides/content-editors/add-newsletter.md)
-- [How to Update Resource Page](../../how-to-guides/content-editors/update-resource-page.md)
-- [Markdown Syntax Reference](../../reference/content-editors/markdown-syntax.md)
+- [How to Add Newsletter](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/add-newsletter)
+- [How to Update Resource Page](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/update-resource-page)
+- [Markdown Syntax Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/markdown-syntax)
 
 ## Related Documentation
 
-- [Markdown Syntax Reference](../../reference/content-editors/markdown-syntax.md)
-- [How to Add Newsletter](../../how-to-guides/content-editors/add-newsletter.md)
-- [How to Add Images](../../how-to-guides/content-editors/add-images-to-library.md)
+- [Markdown Syntax Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/markdown-syntax)
+- [How to Add Newsletter](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/add-newsletter)
+- [How to Add Images](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/add-images-to-library)
 

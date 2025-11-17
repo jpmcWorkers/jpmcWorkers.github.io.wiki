@@ -341,7 +341,7 @@ Test components by using them in pages:
 
 ## Related Documentation
 
-- [Component API Reference](../../reference/developers/component-api.md)
-- [Component Patterns Explanation](../../explanations/developers/component-patterns.md)
-- [Styling System Reference](../../reference/developers/styling-system.md)
+- [Component API Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/component-api)
+- [Component Patterns Explanation](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/component-patterns)
+- [Styling System Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/styling-system)
 

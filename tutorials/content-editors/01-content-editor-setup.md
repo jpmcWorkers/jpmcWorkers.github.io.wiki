@@ -208,9 +208,9 @@ src/pages/
 
 Now that you're set up:
 
-- **[Adding a Newsletter](02-adding-a-newsletter.md)** - Create your first newsletter
-- **[Adding Resources](03-adding-resources.md)** - Create resource pages
-- **[Formatting Content](04-formatting-content.md)** - Master Markdown formatting
+- **[Adding a Newsletter](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/02-adding-a-newsletter)** - Create your first newsletter
+- **[Adding Resources](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/03-adding-resources)** - Create resource pages
+- **[Formatting Content](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/04-formatting-content)** - Master Markdown formatting
 
 ## Troubleshooting
 
@@ -235,7 +235,7 @@ If it's not installed, download from [git-scm.com](https://git-scm.com/).
 
 ## Related Documentation
 
-- [Content Workflow](../../explanations/content-editors/content-workflow.md)
-- [File Naming Conventions](../../reference/content-editors/file-naming-conventions.md)
-- [Markdown Syntax Reference](../../reference/content-editors/markdown-syntax.md)
+- [Content Workflow](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/content-workflow)
+- [File Naming Conventions](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/file-naming-conventions)
+- [Markdown Syntax Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/markdown-syntax)
 

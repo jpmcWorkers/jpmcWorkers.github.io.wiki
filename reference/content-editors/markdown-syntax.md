@@ -84,5 +84,5 @@ code here
 
 ## Related Documentation
 
-- [Formatting Content Tutorial](../../tutorials/content-editors/04-formatting-content.md)
+- [Formatting Content Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/04-formatting-content)
 

@@ -141,7 +141,7 @@ If you add links, verify they work:
 
 ## Related Documentation
 
-- [Adding Resources Tutorial](../../tutorials/content-editors/03-adding-resources.md)
-- [Formatting Content Tutorial](../../tutorials/content-editors/04-formatting-content.md)
-- [Frontmatter Schemas Reference](../../reference/content-editors/frontmatter-schemas.md)
+- [Adding Resources Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/03-adding-resources)
+- [Formatting Content Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/04-formatting-content)
+- [Frontmatter Schemas Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/frontmatter-schemas)
 

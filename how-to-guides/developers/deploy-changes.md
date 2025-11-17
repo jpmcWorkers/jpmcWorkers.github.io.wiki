@@ -167,7 +167,7 @@ git push origin main
 
 ## Related Documentation
 
-- [Deployment Workflow Explanation](../../explanations/developers/deployment-workflow.md)
-- [Deployment Config Reference](../../reference/developers/deployment-config.md)
-- [Testing Basics Tutorial](../../tutorials/developers/06-testing-basics.md)
+- [Deployment Workflow Explanation](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/deployment-workflow)
+- [Deployment Config Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/deployment-config)
+- [Testing Basics Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/06-testing-basics)
 

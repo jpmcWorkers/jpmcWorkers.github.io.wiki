@@ -237,7 +237,7 @@ npm run test:links
 
 ## Related Documentation
 
-- [Testing Basics Tutorial](../../tutorials/developers/06-testing-basics.md)
-- [How to Run Tests](./run-tests.md)
-- [Testing Reference](../../reference/developers/testing-reference.md)
+- [Testing Basics Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/06-testing-basics)
+- [How to Run Tests](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/run-tests)
+- [Testing Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/testing-reference)
 

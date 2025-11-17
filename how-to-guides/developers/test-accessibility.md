@@ -485,8 +485,8 @@ Prefer semantic HTML over ARIA when possible:
 
 ## Related Documentation
 
-- [How to Write a Test](./write-a-test.md)
-- [Testing Reference](../../reference/developers/testing-reference.md)
+- [How to Write a Test](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/write-a-test)
+- [Testing Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/testing-reference)
 - [WCAG Guidelines](https://www.w3.org/WAI/WCAG21/quickref/)
 - [WebAIM Resources](https://webaim.org/resources/)
 

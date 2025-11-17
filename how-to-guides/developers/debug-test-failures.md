@@ -468,8 +468,8 @@ If you're stuck:
 
 ## Related Documentation
 
-- [How to Write a Test](./write-a-test.md)
-- [How to Run Tests](./run-tests.md)
-- [Testing Reference](../../reference/developers/testing-reference.md)
-- [Playwright API Reference](../../reference/developers/playwright-api-reference.md)
+- [How to Write a Test](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/write-a-test)
+- [How to Run Tests](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/run-tests)
+- [Testing Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/testing-reference)
+- [Playwright API Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/playwright-api-reference)
 

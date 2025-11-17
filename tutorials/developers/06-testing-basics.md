@@ -2,7 +2,7 @@
 
 **Type:** Tutorial  
 **Audience:** Developers  
-**Prerequisites:** Completed [Styling with Tailwind](05-styling-with-tailwind.md), basic understanding of testing concepts
+**Prerequisites:** Completed [Styling with Tailwind](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/05-styling-with-tailwind), basic understanding of testing concepts
 
 ## What You'll Learn
 
@@ -372,13 +372,13 @@ Write a test that:
 
 You've learned the basics of testing! Now explore:
 
-- [How to Run Tests](../../how-to-guides/developers/run-tests.md) - More testing workflows
-- [Testing Strategy](../../explanations/developers/testing-strategy.md) - Why we test this way
-- [Testing Reference](../../reference/developers/testing-reference.md) - Complete testing API
+- [How to Run Tests](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/run-tests) - More testing workflows
+- [Testing Strategy](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/testing-strategy) - Why we test this way
+- [Testing Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/testing-reference) - Complete testing API
 
 ## Related Documentation
 
-- [Testing Reference](../../reference/developers/testing-reference.md)
-- [Testing Strategy Explanation](../../explanations/developers/testing-strategy.md)
-- [How to Fix Broken Links](../../how-to-guides/developers/fix-broken-links.md)
+- [Testing Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/testing-reference)
+- [Testing Strategy Explanation](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/testing-strategy)
+- [How to Fix Broken Links](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/fix-broken-links)
 

@@ -29,7 +29,7 @@
 
 ## Test Commands
 
-See [Build Commands Reference](./build-commands.md#testing) for complete command list.
+See [Build Commands Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/build-commands#testing) for complete command list.
 
 ### Quick Reference
 
@@ -599,8 +599,8 @@ await expect(page).toHaveURL(/\/about/);
 
 ## Related Documentation
 
-- [Testing Basics Tutorial](../../tutorials/developers/06-testing-basics.md)
-- [How to Write a Test](../../how-to-guides/developers/write-a-test.md)
-- [How to Run Tests](../../how-to-guides/developers/run-tests.md)
-- [Playwright API Reference](./playwright-api-reference.md)
+- [Testing Basics Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/06-testing-basics)
+- [How to Write a Test](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/write-a-test)
+- [How to Run Tests](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/run-tests)
+- [Playwright API Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/playwright-api-reference)
 - [Playwright Official Docs](https://playwright.dev)

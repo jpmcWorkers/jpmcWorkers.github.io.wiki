@@ -59,6 +59,6 @@ const featured = await getCollection('newsletters', ({ data }) =>
 
 ## Related Documentation
 
-- [Content Collections Tutorial](../../tutorials/developers/04-content-collections.md)
-- [Content Schemas Reference](../../reference/developers/content-schemas.md)
+- [Content Collections Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/04-content-collections)
+- [Content Schemas Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/content-schemas)
 

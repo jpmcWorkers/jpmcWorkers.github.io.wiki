@@ -53,5 +53,5 @@
 
 ## Related Documentation
 
-- [Content Types Reference](./content-types.md)
+- [Content Types Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/content-types)
 
