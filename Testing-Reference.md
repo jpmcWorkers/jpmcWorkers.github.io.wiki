@@ -7,7 +7,7 @@
 
 **Official Documentation:** [playwright.dev](https://playwright.dev/docs/intro)
 
-**[Playwright](https://playwright.dev)** - End-to-end testing framework that runs tests in real browsers.
+**Playwright** - End-to-end testing framework that runs tests in real browsers.
 
 ## Test Files
 

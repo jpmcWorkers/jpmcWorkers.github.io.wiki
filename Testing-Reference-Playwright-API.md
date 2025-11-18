@@ -1,7 +1,6 @@
 # Playwright API Reference
 
-[Playwright](https://playwright.dev) API Reference
-Complete reference for [Playwright](https://playwright.dev) APIs used in this project.
+Complete reference for Playwright APIs used in this project.
 
 ## Test Function
 
