@@ -24,28 +24,26 @@ This training documentation is organized by topic to group related material toge
 ### Content
 All documentation for content editors - adding newsletters, resources, formatting, and managing content:
 
-- **[Getting Started](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-01-Setup)** - Set up your environment
-- **[Tutorials](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-01-Setup)** - Step-by-step lessons (01-04)
-- **[How-to Guides](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-How-to-Add-Newsletter)** - Complete specific content tasks
-- **[Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Reference-Content-Types)** - Content formats and requirements
-- **[Explanations](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Explanation-Content-Organization)** - Content organization and workflow
+- **[Creating Content](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Create)** - Complete guide to creating all content types (newsletters, resources, images, booklets, formatting)
+- **[Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Reference#content--content-types)** - Content formats and requirements
+- **[Explanations](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Guide#content-explanation-content-organization)** - Content organization and workflow
 
 ### Development
 All documentation for developers - building components, pages, styling, and deployment:
 
 - **[Getting Started](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-01-Getting-Started)** - Set up your development environment
 - **[Tutorials](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-01-Getting-Started)** - Step-by-step lessons (01-05)
-- **[How-to Guides](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-How-to-Add-New-Page)** - Complete specific development tasks
-- **[Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference-Project-Structure)** - Technical specifications and APIs
-- **[Explanations](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Explanation-Architecture-Overview)** - Architecture and design decisions
+- **[How-to Guides](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-How-to#development--add-new-page)** - Complete specific development tasks
+- **[Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference#development--project-structure)** - Technical specifications and APIs
+- **[Explanations](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Guide#development-explanation-architecture-overview)** - Architecture and design decisions
 
 ### Testing
 All testing documentation using Playwright - writing tests, debugging, and testing strategies:
 
 - **[Basics Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-01-Basics)** - Learn how to write and run tests
-- **[How-to Guides](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-How-to-Write-Test)** - Write tests, debug failures, test accessibility
+- **[How-to Guides](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-How-to#testing--write-test)** - Write tests, debug failures, test accessibility
 - **[Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-Reference)** - Complete testing API reference
-- **[Explanations](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-Explanation-Strategy)** - Testing strategy and why we use Playwright
+- **[Explanations](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-Guide#testing-explanation-strategy)** - Testing strategy and why we use Playwright
 
 ## Quick Start
 
@@ -56,10 +54,9 @@ All testing documentation using Playwright - writing tests, debugging, and testi
 4. Refer to how-to guides and reference docs as needed
 
 ### New Content Editors
-1. Start with [Content: Setup](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-01-Setup)
-2. Follow the content tutorials in order (01-04)
-3. Use how-to guides for specific content tasks
-4. Refer to reference docs for formatting and requirements
+1. Start with [Creating Content](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Create) - Complete guide to all content types
+2. Use the table of contents to jump to specific content types (newsletters, resources, images, booklets)
+3. Refer to reference docs for detailed formatting and requirements
 
 ## Documentation Standards
 
@@ -82,7 +79,7 @@ If you find errors, gaps, or areas for improvement in this documentation:
 
 ## Getting Help
 
-- For **content** questions, check the [Content](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-01-Setup) section
+- For **content** questions, check the [Creating Content](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Create) guide
 - For **development** questions, check the [Development](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-01-Getting-Started) section
 - For **testing** questions, check the [Testing](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-01-Basics) section
 - If you're stuck, reach out to the maintainers

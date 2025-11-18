@@ -291,7 +291,7 @@ Now that you understand Astro basics:
 
 ## Related Documentation
 
-- [Why Astro?](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Explanation-Why-Astro)
-- [Component Patterns](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Explanation-Component-Patterns)
-- [Project Structure Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference-Project-Structure)
+- [Why Astro?](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Guide#development-explanation-why-astro)
+- [Component Patterns](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Guide#development-explanation-component-patterns)
+- [Project Structure Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference#development--project-structure)
 

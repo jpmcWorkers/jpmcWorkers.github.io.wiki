@@ -301,7 +301,7 @@ const unionResources = resources.filter(resource =>
 
 ## Related Documentation
 
-- [Content Collections Explained](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Explanation-Content-Collections)
-- [Content Schemas Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference-Content-Schemas)
-- [How to Add a Content Collection](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-How-to-Add-Content-Collection)
+- [Content Collections Explained](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Guide#development-explanation-content-collections)
+- [Content Schemas Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference#development--content-schemas)
+- [How to Add a Content Collection](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-How-to#development--add-content-collection)
 

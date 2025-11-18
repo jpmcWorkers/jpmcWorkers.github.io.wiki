@@ -380,7 +380,7 @@ Then use it in a test page with 3 different feature cards.
 
 ## Related Documentation
 
-- [Component API Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference-Component-API)
-- [Component Patterns](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Explanation-Component-Patterns)
-- [How to Create a Component](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-How-to-Create-Component)
+- [Component API Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference#development--component-api)
+- [Component Patterns](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Guide#development-explanation-component-patterns)
+- [How to Create a Component](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-How-to#development--create-component)
 

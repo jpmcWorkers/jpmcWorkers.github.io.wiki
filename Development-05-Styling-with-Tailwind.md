@@ -340,11 +340,11 @@ Style a newsletter card component with:
 ## Next Steps
 
 - **[Testing Basics](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-01-Basics)** - Test your styled components
-- **[Component Patterns](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Explanation-Component-Patterns)** - Learn more styling patterns
+- **[Component Patterns](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Guide#development-explanation-component-patterns)** - Learn more styling patterns
 
 ## Related Documentation
 
-- [Styling System Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference-Styling-System)
-- [Styling Approach Explanation](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Explanation-Styling-Approach)
-- [Component API Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference-Component-API)
+- [Styling System Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference#development--styling-system)
+- [Styling Approach Explanation](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Guide#development-explanation-styling-approach)
+- [Component API Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference#development--component-api)
 

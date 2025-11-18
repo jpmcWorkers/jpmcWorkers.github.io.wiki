@@ -174,7 +174,7 @@ If you see an error about the port being in use:
 
 ## Related Documentation
 
-- [Project Structure Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference-Project-Structure)
-- [Build Commands Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference-Build-Commands)
-- [Architecture Overview](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Explanation-Architecture-Overview)
+- [Project Structure Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference#development--project-structure)
+- [Build Commands Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference#development--build-commands)
+- [Architecture Overview](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Guide#development-explanation-architecture-overview)
 

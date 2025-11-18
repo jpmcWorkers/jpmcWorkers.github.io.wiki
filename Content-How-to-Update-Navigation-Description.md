@@ -140,6 +140,6 @@ description: "Resources"
 
 ## Related Documentation
 
-- [Navigation Config Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference-Navigation-Config)
-- [How to Modify Navigation](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-How-to-Modify-Navigation) (for developers)
+- [Navigation Config Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference#development--navigation-config)
+- [How to Modify Navigation](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-How-to#development--modify-navigation) (for developers)
 
