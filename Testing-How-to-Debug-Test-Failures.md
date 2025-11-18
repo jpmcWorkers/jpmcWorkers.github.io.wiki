@@ -458,7 +458,7 @@ If you're stuck:
 
 1. **Check the error message** - It often tells you what's wrong
 2. **Use UI mode** - Visual debugging is powerful
-3. **Check Playwright docs** - [playwright.dev](https://playwright.dev)
+3. **Check Playwright docs** - [playwright.dev](https://playwright.dev/docs/intro)
 4. **Ask for help** - Share the error and what you've tried
 
 ## Related Documentation

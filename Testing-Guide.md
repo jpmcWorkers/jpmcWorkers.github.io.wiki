@@ -419,6 +419,6 @@ With Playwright, we could add:
 
 - [Testing Strategy](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-Explanation-Strategy)
 - [Testing Basics Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-01-Basics)
-- [Playwright Official Docs](https://playwright.dev)
+- [Playwright Official Docs](https://playwright.dev/docs/intro)
 
 ---

@@ -5,7 +5,7 @@
 
 ## Test Framework
 
-**Official Documentation:** [playwright.dev](https://playwright.dev/docs)
+**Official Documentation:** [playwright.dev](https://playwright.dev/docs/intro)
 
 **[Playwright](https://playwright.dev)** - End-to-end testing framework that runs tests in real browsers.
 
@@ -55,7 +55,7 @@ npm run test:quick        # Quick link check (Node script)
 ### Basic Test
 
 ```javascript
-import { test, expect } from '@[playwright](https://playwright.dev)/test';
+import { test, expect } from '@playwright/test';
 
 test('test name', async ({ page }) => {
   // Test code
@@ -404,7 +404,7 @@ await page.screenshot({ path: 'viewport.png' });
 
 ### Videos
 
-Videos are automatically recorded on failure (configured in `[playwright](https://playwright.dev).config.js`).
+Videos are automatically recorded on failure (configured in `playwright.config.js`).
 
 ## Network
 
@@ -581,7 +581,7 @@ Shows:
 
 ### JSON Report
 
-Configured in `[playwright](https://playwright.dev).config.js` to output `test-results.json`.
+Configured in `playwright.config.js` to output `test-results.json`.
 
 ## Common Patterns
 
@@ -622,14 +622,14 @@ await expect(page).toHaveURL(/\/about/);
 - [Testing Basics Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-01-Basics)
 - [How to Write a Test](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-How-to-Write-Test)
 - [How to Run Tests](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-How-to-Run-Tests)
-- [[Playwright](https://playwright.dev) API Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-Reference#[playwright](https://playwright.dev)-api)
-- [[Playwright](https://playwright.dev) Official Docs](https://[playwright](https://playwright.dev).dev)
+- [Playwright API Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-Reference#playwright-api)
+- [Playwright Official Docs](https://playwright.dev/docs/intro)
 
 ---
 
-## [Playwright](https://playwright.dev) API Reference {#[playwright](https://playwright.dev)-api}
-[Playwright](https://playwright.dev) API Reference
-Complete reference for [Playwright](https://playwright.dev) APIs used in this project.
+## Playwright API Reference {#playwright-api}
+
+Complete reference for Playwright APIs used in this project.
 
 ## Test Function
 
@@ -1325,4 +1325,4 @@ Releases key.
 
 - [Testing Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-Reference)
 - [How to Write a Test](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-How-to-Write-Test)
-- [[Playwright](https://playwright.dev) Official API Docs](https://[playwright](https://playwright.dev).dev/docs/api/class-[playwright](https://playwright.dev))
+- [Playwright Official API Docs](https://playwright.dev/docs/api/class-playwright)

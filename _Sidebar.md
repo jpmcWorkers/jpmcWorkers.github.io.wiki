@@ -81,5 +81,5 @@
 ## Official Documentation
 - [Astro Docs](https://docs.astro.build)
 - [Tailwind CSS Docs](https://tailwindcss.com/docs)
-- [Playwright Docs](https://playwright.dev/docs)
+- [Playwright Docs](https://playwright.dev/docs/intro)
 
