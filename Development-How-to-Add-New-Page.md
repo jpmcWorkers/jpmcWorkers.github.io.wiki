@@ -200,6 +200,6 @@ const { slug } = Astro.params;
 
 ## Related Documentation
 
-- [Project Structure Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference-Project-Structure)
-- [Component API Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference-Component-API)
-- [Styling System Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference-Styling-System)
+- [Project Structure Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference#development--project-structure)
+- [Component API Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference#development--component-api)
+- [Styling System Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference#development--styling-system)

@@ -172,7 +172,7 @@ interface Props {
 ## Related Documentation
 
 - [How to Create a Component](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-How-to-Create-Component)
-- [Component Patterns Explanation](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Explanation-Component-Patterns)
+- [Component Patterns Explanation](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Guide#development-explanation-component-patterns)
 
 ---
 
@@ -339,7 +339,7 @@ const item = await getEntry('collectionName', 'item-id');
 ## Related Documentation
 
 - [How to Deploy Changes](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-How-to-Deploy-Changes)
-- [Deployment Workflow Explanation](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Explanation-Deployment-Workflow)
+- [Deployment Workflow Explanation](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Guide#development-explanation-deployment-workflow)
 
 ---
 
@@ -551,9 +551,9 @@ TypeScript configuration:
 
 ## Related Documentation
 
-- [Component API Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference-Component-API)
-- [Content Schemas Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference-Content-Schemas)
-- [Build Commands Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference-Build-Commands)
+- [Component API Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference#development--component-api)
+- [Content Schemas Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference#development--content-schemas)
+- [Build Commands Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference#development--build-commands)
 
 ---
 
@@ -637,6 +637,6 @@ Defined in `src/styles/global.css`:
 ## Related Documentation
 
 - [Styling with Tailwind Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-05-Styling-with-Tailwind)
-- [Styling Approach Explanation](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Explanation-Styling-Approach)
+- [Styling Approach Explanation](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Guide#development-explanation-styling-approach)
 
 ---

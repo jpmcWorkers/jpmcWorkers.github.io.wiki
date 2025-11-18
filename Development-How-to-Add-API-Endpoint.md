@@ -109,6 +109,6 @@ For this project (GitHub Pages):
 
 ## Related Documentation
 
-- [Architecture Overview](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Explanation-Architecture-Overview)
-- [Deployment Workflow](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Explanation-Deployment-Workflow)
-- [Project Structure Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference-Project-Structure)
+- [Architecture Overview](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Guide#development-explanation-architecture-overview)
+- [Deployment Workflow](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Guide#development-explanation-deployment-workflow)
+- [Project Structure Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference#development--project-structure)

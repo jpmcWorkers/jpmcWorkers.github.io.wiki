@@ -52,7 +52,7 @@ This is a **static site** built with **Astro**, deployed to **GitHub Pages**.
 
 ## Project Structure
 
-See [Project Structure Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference-Project-Structure)
+See [Project Structure Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference#development--project-structure)
 
 ## Data Flow
 
@@ -71,9 +71,9 @@ See [Project Structure Reference](https://github.com/jpmcWorkers/jpmcWorkers.git
 
 ## Related Documentation
 
-- [Why Astro?](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Explanation-Why-Astro)
-- [Content Collections Explained](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Explanation-Content-Collections)
-- [Component Patterns](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Explanation-Component-Patterns)
+- [Why Astro?](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Guide#development-explanation-why-astro)
+- [Content Collections Explained](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Guide#development-explanation-content-collections)
+- [Component Patterns](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Guide#development-explanation-component-patterns)
 
 ---
 
@@ -136,7 +136,7 @@ const { size = "md", color = "blue" } = Astro.props;
 ## Related Documentation
 
 - [Your First Component Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-03-Your-First-Component)
-- [Component API Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference-Component-API)
+- [Component API Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference#development--component-api)
 
 ---
 
@@ -198,7 +198,7 @@ const featured = await getCollection('newsletters', ({ data }) =>
 ## Related Documentation
 
 - [Content Collections Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-04-Content-Collections)
-- [Content Schemas Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference-Content-Schemas)
+- [Content Schemas Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference#development--content-schemas)
 
 ---
 
@@ -238,7 +238,7 @@ All pages pre-rendered at build time:
 ## Related Documentation
 
 - [How to Deploy Changes](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-How-to-Deploy-Changes)
-- [Deployment Config Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference-Deployment-Config)
+- [Deployment Config Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference#development--deployment-config)
 
 ---
 
@@ -295,7 +295,7 @@ Mobile-first approach:
 ## Related Documentation
 
 - [Styling with Tailwind Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-05-Styling-with-Tailwind)
-- [Styling System Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference-Styling-System)
+- [Styling System Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference#development--styling-system)
 
 ---
 
@@ -343,7 +343,7 @@ Astro is perfect for this content-heavy website because:
 
 ## Related Documentation
 
-- [Architecture Overview](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Explanation-Architecture-Overview)
-- [Content Collections Explained](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Explanation-Content-Collections)
+- [Architecture Overview](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Guide#development-explanation-architecture-overview)
+- [Content Collections Explained](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Guide#development-explanation-content-collections)
 
 ---

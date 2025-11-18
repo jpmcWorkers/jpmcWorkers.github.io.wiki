@@ -163,7 +163,7 @@ PDFs in `public/booklets/`
 
 ## Related Documentation
 
-- [Content Organization](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Explanation-Content-Organization)
+- [Content Organization](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Guide#content-explanation-content-organization)
 - [Adding a Newsletter Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-02-Adding-Newsletter)
 
 ---

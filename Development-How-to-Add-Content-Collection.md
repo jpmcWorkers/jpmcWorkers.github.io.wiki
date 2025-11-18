@@ -292,5 +292,5 @@ const featuredPosts = await getCollection('blog', ({ data }) => {
 ## Related Documentation
 
 - [Content Collections Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-04-Content-Collections)
-- [Content Schemas Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference-Content-Schemas)
-- [Content Collections Explained](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Explanation-Content-Collections)
+- [Content Schemas Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference#development--content-schemas)
+- [Content Collections Explained](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Guide#development-explanation-content-collections)

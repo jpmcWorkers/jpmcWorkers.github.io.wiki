@@ -248,7 +248,7 @@ Update footer separately if needed.
 
 ## Related Documentation
 
-- [Navigation Config Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference-Navigation-Config)
-- [Project Structure Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference-Project-Structure)
+- [Navigation Config Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference#development--navigation-config)
+- [Project Structure Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-Reference#development--project-structure)
 
 ---
