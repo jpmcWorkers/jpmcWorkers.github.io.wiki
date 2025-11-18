@@ -1,12 +1,14 @@
-# Reference Reference
+# Content Reference
 
 ## Table of Contents
 
 - [Content Types Reference](#content--content-types)
-- [File Naming Conventions Reference](#content--file-naming)
 - [Frontmatter Schemas Reference](#content--frontmatter-schemas)
 - [Image Guidelines Reference](#content--image-guidelines)
-- [Markdown Syntax Reference](#content--markdown-syntax)
+
+**See Also:**
+- [File Naming Conventions Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Reference-File-Naming-Conventions)
+- [Markdown Syntax Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Reference-Markdown-Syntax)
 
 ---
 
@@ -45,63 +47,9 @@ Printable booklets and PDFs.
 
 ## Related Documentation
 
-- [Adding a Newsletter Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Create#creating-newsletters)
-- [Adding Resources Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Create#creating-resources)
-
----
-
-## File Naming Conventions Reference {#content--file-naming}
-## Newsletters
-
-**Format:** `YYYY-MM.md`
-
-**Examples:**
-- `2025-12.md` - December 2025
-- `2026-01.md` - January 2026
-
-**Location:** `src/pages/newsletters/`
-
-## Resources
-
-**Format:** `kebab-case.md`
-
-**Examples:**
-- `qa.md`
-- `mission.md`
-- `rto-petition-status.md`
-
-**Location:** `src/pages/content/`
-
-## Images
-
-**Format:** `descriptive-name.png` (or `.jpg`, `.webp`)
-
-**Examples:**
-- `pizza-party-poster.png`
-- `newsletter-header-dec-2025.png`
-
-**Location:** `public/images/`
-
-## Booklets
-
-**Format:** Folder with descriptive name, containing PDF/image
-
-**Examples:**
-- `right-to-union/Right-to-Union.pdf`
-- `organizing-guide/organizing-guide.pdf`
-
-**Location:** `public/booklets/`
-
-## Best Practices
-
-- Use lowercase
-- Use hyphens for spaces
-- Be descriptive
-- Keep names concise
-
-## Related Documentation
-
-- [Content Types Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Reference-Content-Types)
+- [Adding a Newsletter Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-02-Adding-Newsletter)
+- [Adding Resources Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-03-Adding-Resources)
+- [File Naming Conventions Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Reference-File-Naming-Conventions)
 
 ---
 
@@ -168,8 +116,8 @@ layout: ~/layouts/[Markdown](https://www.markdownguide.org/).astro
 
 ## Related Documentation
 
-- [Adding a Newsletter Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Create#creating-newsletters)
-- [Adding Resources Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Create#creating-resources)
+- [Adding a Newsletter Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-02-Adding-Newsletter)
+- [Adding Resources Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-03-Adding-Resources)
 
 ---
 
@@ -210,104 +158,8 @@ Always include descriptive alt text:
 
 ## Related Documentation
 
-- [How to Add Images](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Create#adding-images)
-
----
-
-## Markdown Syntax Reference {#content--markdown-syntax}
-
-**Official Documentation:** [Markdown Guide](https://www.markdownguide.org/) | [Basic Syntax](https://www.markdownguide.org/basic-syntax/) | [Extended Syntax](https://www.markdownguide.org/extended-syntax/)
-## Headings
-
-**See:** [Markdown Headings](https://www.markdownguide.org/basic-syntax/#headings)
-
-```markdown
-# Heading 1
-## Heading 2
-### Heading 3
-#### Heading 4
-```
-
-## Text Formatting
-
-**See:** [Markdown Text Formatting](https://www.markdownguide.org/basic-syntax/#emphasis)
-
-```markdown
-**bold** or __bold__
-*italic* or _italic_
-***bold and italic***
-~~strikethrough~~
-`inline code`
-```
-
-## Lists
-
-### Unordered
-
-```markdown
-- Item 1
-- Item 2
-  - Sub-item
-```
-
-### Ordered
-
-```markdown
-1. First
-2. Second
-3. Third
-```
-
-## Links
-
-**See:** [Markdown Links](https://www.markdownguide.org/basic-syntax/#links)
-
-```markdown
-[Link text](https://example.com)
-[Internal link](/path)
-```
-
-## Images
-
-**See:** [Markdown Images](https://www.markdownguide.org/basic-syntax/#images)
-
-```markdown
-![Alt text](/images/path.png)
-```
-
-## Code Blocks
-
-````markdown
-```language
-code here
-```
-````
-
-## Blockquotes
-
-```markdown
-> Quote text
-> Multiple lines
-```
-
-## Tables
-
-**See:** [Markdown Tables](https://www.markdownguide.org/extended-syntax/#tables)
-
-```markdown
-| Column 1 | Column 2 |
-|----------|----------|
-| Data     | Data     |
-```
-
-## Horizontal Rules
-
-```markdown
----
-```
-
-## Related Documentation
-
-- [Formatting Content Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Create#formatting-content)
+- [How to Add Images](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-How-to-Add-Images)
+- [Markdown Syntax Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Reference-Markdown-Syntax)
+- [Formatting Content Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-04-Formatting-Content)
 
 ---
