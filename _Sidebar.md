@@ -1,7 +1,7 @@
 # Training Documentation
 
 ## Getting Started
-- [Home](JPMC-Workers-Alliance-Website)
+- [Home](Home)
 - [Content: Setup](Content-01-Setup)
 - [Development: Getting Started](Development-01-Getting-Started)
 
