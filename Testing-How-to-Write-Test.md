@@ -463,7 +463,7 @@ npm run test
 
 - [Testing Basics Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-01-Basics)
 - [How to Run Tests](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-How-to-Run-Tests)
-- [How to Debug Test Failures](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-How-to-Debug-Failures)
+- [How to Debug Test Failures](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-How-to-Debug-Test-Failures)
 - [Testing Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-Reference)
 - [Playwright API Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-Reference-Playwright-API)
 

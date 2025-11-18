@@ -620,8 +620,8 @@ await expect(page).toHaveURL(/\/about/);
 ## Related Documentation
 
 - [Testing Basics Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-01-Basics)
-- [How to Write a Test](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-How-to#testing--write-test)
-- [How to Run Tests](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-How-to#testing--run-tests)
+- [How to Write a Test](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-How-to-Write-Test)
+- [How to Run Tests](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-How-to-Run-Tests)
 - [[Playwright](https://playwright.dev) API Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-Reference#[playwright](https://playwright.dev)-api)
 - [[Playwright](https://playwright.dev) Official Docs](https://[playwright](https://playwright.dev).dev)
 
@@ -1324,5 +1324,5 @@ Releases key.
 ## Related Documentation
 
 - [Testing Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-Reference)
-- [How to Write a Test](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-How-to#testing--write-test)
+- [How to Write a Test](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-How-to-Write-Test)
 - [[Playwright](https://playwright.dev) Official API Docs](https://[playwright](https://playwright.dev).dev/docs/api/class-[playwright](https://playwright.dev))

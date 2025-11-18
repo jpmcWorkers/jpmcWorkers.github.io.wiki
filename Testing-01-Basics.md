@@ -372,7 +372,7 @@ Write a test that:
 
 You've learned the basics of testing! Now explore:
 
-- [How to Run Tests](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-How-to#testing--run-tests) - More testing workflows
+- [How to Run Tests](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-How-to-Run-Tests) - More testing workflows
 - [Testing Strategy](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-Guide#testing-explanation-strategy) - Why we test this way
 - [Testing Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-Reference) - Complete testing API
 
@@ -380,5 +380,5 @@ You've learned the basics of testing! Now explore:
 
 - [Testing Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-Reference)
 - [Testing Strategy Explanation](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Testing-Guide#testing-explanation-strategy)
-- [How to Fix Broken Links](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-How-to#development--fix-broken-links)
+- [How to Fix Broken Links](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Development-How-to-Fix-Broken-Links)
 

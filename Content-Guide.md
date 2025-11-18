@@ -1,4 +1,4 @@
-# Guide Guide
+# Content Guide
 
 ## Table of Contents
 
@@ -59,8 +59,8 @@
 
 ## Related Documentation
 
-- [Formatting Content Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Create#formatting-content)
-- [Image Guidelines Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Reference-Image-Guidelines)
+- [Formatting Content Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-04-Formatting-Content)
+- [Image Guidelines Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Reference#content--image-guidelines)
 
 ---
 
@@ -105,8 +105,8 @@ Descriptive: `descriptive-name.png`
 
 ## Related Documentation
 
-- [File Naming Conventions Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Reference-File-Naming)
-- [Content Types Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Reference-Content-Types)
+- [File Naming Conventions Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Reference-File-Naming-Conventions)
+- [Content Types Reference](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Reference#content--content-types)
 
 ---
 
@@ -164,6 +164,6 @@ PDFs in `public/booklets/`
 ## Related Documentation
 
 - [Content Organization](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Explanation-Content-Organization)
-- [Adding a Newsletter Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-Create#creating-newsletters)
+- [Adding a Newsletter Tutorial](https://github.com/jpmcWorkers/jpmcWorkers.github.io/wiki/Content-02-Adding-Newsletter)
 
 ---
